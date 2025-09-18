@@ -1,0 +1,88 @@
+{
+  "name": "Danush Vikraman",
+  "contact": {
+    "phone": "+91 8971095599",
+    "email": "danushvikraman004@gmail.com",
+    "linkedin": "https://linkedin.com/in/yourusername",
+    "github": "https://github.com/DanushVikraman007"
+  },
+  "summary": "Passionate student willing to adapt and overcome challenges to learn new things and to step out of my comfort zone.",
+  "education": [
+    {
+      "degree": "B.Tech in Electronics and Communications",
+      "school": "PES University",
+      "grade": "SGPA: 8.25, CGPA: 7.35 (6th sem)"
+    },
+    {
+      "degree": "12th CBSE",
+      "school": "Sri Chaitanya Techno",
+      "grade": "80%"
+    },
+    {
+      "degree": "10th ICSE",
+      "school": "St Johns High School",
+      "grade": "84%"
+    }
+  ],
+  "projects": [
+    {
+      "title": "8-bit Vedic Multiplier",
+      "desc": "Designed an 8-bit Vedic multiplier for improved speed.",
+      "tools": ["System Verilog", "Quartus Prime"]
+    },
+    {
+      "title": "7T SRAM",
+      "desc": "Designed and analysed a 7T SRAM cell for power performance.",
+      "tools": ["Cadence"]
+    },
+    {
+      "title": "KICAD Design",
+      "desc": "Designed a custom multiplexer with custom footprints for fabrication.",
+      "tools": ["KICAD"]
+    },
+    {
+      "title": "Rock Paper Scissors Game",
+      "desc": "Implemented a real-time game using Python and OpenCV.",
+      "tools": ["Python", "OpenCV"]
+    },
+    {
+      "title": "RSA Encryption Algorithm",
+      "desc": "Implemented RSA encryption and decryption algorithm.",
+      "tools": ["Python", "NumPy"]
+    },
+    {
+      "title": "Quantum Research Paper Implementation",
+      "desc": "Implemented concepts from a non-Hermitian system research paper.",
+      "tools": ["Python", "Qiskit", "IBM Quantum Composer"],
+      "link": "https://www.nature.com/articles/s41598-021-93192-x"
+    },
+    {
+      "title": "Signal Transmission System for Green Ambulance Corridor",
+      "desc": "Built an RF receiver-transmitter system with isolated control systems for ambulance travel.",
+      "tools": ["Arduino Uno", "Arduino IDE", "RF Transmitter/Receiver"]
+    },
+    {
+      "title": "Single cycle RISC-V",
+      "desc": "Built a single-stage RISC-V processor with integrated stages.",
+      "tools": ["Quartus Prime"]
+    }
+  ],
+  "skills": {
+    "technical": ["Robotics", "Python", "Image Processing"],
+    "languages": ["Python", "C", "Java", "System Verilog", "MATLAB", "Assembly 8086"],
+    "tools": ["Quartus Prime", "Cadence", "Arduino", "MATLAB", "KICAD"]
+  },
+  "certifications": [
+    "Operating Systems Certification Course",
+    "Robotics Certification (20 hrs each for Levels 1 & 2)",
+    "Electronics Training Level 1 (20 hrs)",
+    "CodeChef Certification",
+    "Deloitte Data Analytics Job Simulation",
+    "Deloitte Cybersecurity Job Simulation",
+    "IBM AI Badge"
+  ],
+  "extracurricular": [
+    "Swimming",
+    "Hackathon-Infynite: Top 30/120 teams across 14 colleges"
+  ]
+}
